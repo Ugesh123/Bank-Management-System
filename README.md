@@ -137,5 +137,5 @@ We welcome contributions to enhance this project! Feel free to fork the reposito
 
 For any queries or issues, feel free to connect with us through our social media channels:
 
-- **LinkedIn**: [MOHAMMED HABEEBUDDIN](https://www.linkedin.com/in/mohammed-habeebuddin-a108ab288/)
+
 
